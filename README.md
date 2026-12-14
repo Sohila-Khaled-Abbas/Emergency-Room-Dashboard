@@ -1,40 +1,69 @@
-# Emergency Room Dashboard  
+<div align="center">
 
-![Hospital ER Dashboard Preview](images/dashboard-preview.png)  
+# Emergency Room Analytics Dashboard
 
-An interactive Power BI dashboard analyzing emergency room data to provide actionable insights for healthcare professionals.  
+**A Power BI case study exploring emergency department activity, patient experience, and visit patterns.**
 
-## Features  
-- **Patient Satisfaction Metrics**: Tracks satisfaction scores and highlights improvements.  
-- **Visit Trends**: Analyzes busiest days, demographic data, and visit growth.  
-- **Interactive Design**: Slicers, drill-through pages, and tooltips for enhanced usability.  
+![Power BI](https://img.shields.io/badge/Power%20BI-Interactive%20Report-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111)
+![CSV](https://img.shields.io/badge/Data-CSV-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![License](https://img.shields.io/github/license/Sohila-Khaled-Abbas/Emergency-Room-Dashboard?style=for-the-badge)
 
-## Results  
-- Increased patient satisfaction by **13%**.  
-- Reduced average wait times by **1.9%**.  
+[Power BI file](src/Emergency-Room-Dashboard.pbix) · [Source data](src/Hospital-ER.csv) · [Repository](https://github.com/Sohila-Khaled-Abbas/Emergency-Room-Dashboard)
 
-## Technical Highlights  
-- **Power BI Tools**: Developed advanced DAX measures and optimized performance using **DAX Studio**.  
-- **Data Insights**: Extracted key insights using DAX formulas for metrics like `AvgSatisfactionScore`, `VisitGrowth`, and `BusiestDay`.  
+</div>
 
-## Inspiration  
-This project was inspired by the [Abdelytics tutorial](https://www.youtube.com/watch?v=...) and design ideas from [Wecare Medical Admin Dashboard on Dribbble](https://dribbble.com/shots/21217373-Medical-Admin-Dashboard-Wecare).  
+---
 
-## Color Palette  
-The dashboard uses a custom color palette: [View Palette](https://color.adobe.com/Emergency-Room-Visits-Dashboard-color-theme-ca3024bf-ff70-46b1-8353-fcc4417f3dd2/).  
+## Project overview
 
-## Quick Start  
-1. Download the `.pbix` file from the `src/` folder.  
-2. Open it in **Power BI Desktop**.  
-3. Connect to the `Hospital-ER.csv` file if prompted for data sources.  
+This portfolio project uses an emergency-room visit dataset to explore operational and patient-experience questions in a Power BI report. It brings together headline indicators, visit trends, demographic breakdowns, and interactive report navigation.
 
-## Repository Structure  
-- `src/`: Contains the raw Power BI dashboard file (`.pbix`) and the raw data file (`.csv`).  
-- `docs/`: Includes the project documentation (`.pdf`) and README.  
-- `images/`: Contains screenshots or previews of the dashboard.  
+The report is intended for analytical exploration and dashboard-design practice. It is **not** a clinical decision-support system, and its charts should not be used to make patient-care decisions.
 
-## Contributing  
-Feel free to fork the repository and suggest improvements or new features!  
+## Questions explored
 
-## License  
-This repository is under the MIT License.  
+- How do emergency-room visits change across days and time periods?
+- How are visits distributed across patient demographic groups?
+- What patterns appear in the available patient-satisfaction measures?
+- How can users navigate from summary indicators to more detailed views?
+
+## Report features
+
+| Area | Analytical focus |
+| --- | --- |
+| Patient experience | Satisfaction measures available in the source data |
+| Visit patterns | Volume and distribution over time |
+| Demographics | Patient segments and visit composition |
+| Interactivity | Slicers, drill-through navigation, and tooltips |
+| Measures | DAX calculations for report KPIs and comparisons |
+
+## Repository contents
+
+| Path | Description |
+| --- | --- |
+| src/Emergency-Room-Dashboard.pbix | Editable Power BI report |
+| src/Hospital-ER.csv | Dataset used by the report |
+| images/ | Dashboard preview assets |
+| docs/ | Supporting project documentation |
+| LICENSE | Project license |
+
+## Open the report
+
+1. Clone or download this repository.
+2. Open the Power BI file in Power BI Desktop.
+3. When prompted, point the data source to the included Hospital-ER.csv file.
+4. Refresh the model, then explore the report pages and filters.
+
+## Tools and techniques
+
+- **Power BI** for report design and interactive exploration.
+- **DAX** for measures and report calculations.
+- **Data visualization** for operational trends and patient-experience indicators.
+
+## Interpretation notes
+
+This repository documents a dashboard built from the included dataset. It does not establish that a real hospital achieved an improvement in satisfaction or waiting times. Any KPI values shown in the report are descriptive results for the dataset and should not be interpreted as causal outcomes.
+
+## License
+
+See the LICENSE file for the terms that apply to this repository.
